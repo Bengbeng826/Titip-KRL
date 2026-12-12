@@ -1,0 +1,8 @@
+<?php
+namespace App\Models;
+use Illuminate\Database\Eloquent\Model;
+
+class StorageLocation extends Model {
+    protected $fillable = ['station_id', 'name', 'description'];
+    public function station() { return $this->belongsTo(Station::class); }
+}
